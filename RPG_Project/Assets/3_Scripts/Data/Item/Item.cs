@@ -22,9 +22,13 @@ public class Item
         id = itemObject.data.id;
 
         buffs = new Buff[itemObject.data.buffs.Length];
+
         for(int i = 0; i < buffs.Length; i++)
         {
-            
+            buffs[i] = new Buff()
+            {
+                type = itemObject.data.buffs[i].type
+            };
         }
     }
 }

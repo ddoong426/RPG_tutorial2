@@ -2527,9 +2527,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf94a12ace5fbc24f89a4d6adfaba71f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  footStepSFX: {fileID: 0}
-  BuzzingLightSFX: {fileID: 0}
-  CandleSFX: {fileID: 0}
+  footStepSFX: {fileID: 8300000, guid: 747a5ee537c9b5047bde377404a1f8cd, type: 3}
+  BuzzingLightSFX: {fileID: 8300000, guid: 747a5ee537c9b5047bde377404a1f8cd, type: 3}
+  CandleSFX: {fileID: 8300000, guid: 747a5ee537c9b5047bde377404a1f8cd, type: 3}
 --- !u!4 &1561860911
 Transform:
   m_ObjectHideFlags: 0
@@ -6157,6 +6157,11 @@ PrefabInstance:
     - target: {fileID: 1325452236965322738, guid: eb02d10f9e573b14cb4deba3ba0556c9,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1376001136091002141, guid: eb02d10f9e573b14cb4deba3ba0556c9,
+        type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1814708095539004744, guid: eb02d10f9e573b14cb4deba3ba0556c9,
