@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9f7227650439b464b97f2dddf511089e, type: 3}
-  m_Name: EquipmentInventory
+  m_Name: Equipment
   m_EditorClassIdentifier: 
-  database: {fileID: 0}
+  database: {fileID: 11400000, guid: 7c7d55a5db881b7458a6133b0c766aef, type: 2}
   type: 0
   container:
     slots:

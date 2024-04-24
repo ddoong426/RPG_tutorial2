@@ -17,6 +17,8 @@ public class PlayerInGameUI : MonoBehaviour
 
     // UI scripts Components
     public PlayerStatsUI playerStatsUI;
+    public DynamicInventory dynamicInventory;
+    public StaticInventory staticInventory;
 
     public void InitializeSlider()
     {
@@ -29,6 +31,16 @@ public class PlayerInGameUI : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.I))
         {
             playerStatsUI.gameObject.SetActive(!playerStatsUI.gameObject.activeSelf);
+        }
+
+        if (Input.GetKeyDown(KeyCode.O))
+        {
+            staticInventory.gameObject.SetActive(!staticInventory.gameObject.activeSelf);
+        }
+
+        if (Input.GetKeyDown(KeyCode.P))
+        {
+            dynamicInventory.gameObject.SetActive(!dynamicInventory.gameObject.activeSelf);
         }
     }
 

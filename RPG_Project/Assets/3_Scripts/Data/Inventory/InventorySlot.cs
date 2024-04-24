@@ -8,7 +8,7 @@ public class InventorySlot
 {
     public ItemType[] allowItems = new ItemType[0];
 
-    public InventoryObject parent;
+    [NonSerialized] public InventoryObject parent;
 
     public GameObject slotUI;
 

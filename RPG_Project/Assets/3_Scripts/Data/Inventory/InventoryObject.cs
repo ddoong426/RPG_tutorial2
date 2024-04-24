@@ -48,7 +48,7 @@ public class InventoryObject : ScriptableObject
         // 현재 같은 아이템이 있는지 확인하는 기능
         InventorySlot slot = FindItemInventory(item);
 
-        if (database.itemObjects[item.id].stackable || slot == null)
+        if (!database.itemObjects[item.id].stackable || slot == null)
         {
             if (EmptySlotCount <= 0)
                 return false;
@@ -69,19 +69,35 @@ public class InventoryObject : ScriptableObject
     private InventorySlot FindItemInventory(Item item)
     {
         return Slots.FirstOrDefault(slot => slot.item.id == item.id);
+
+        // foreach (var slot in Slots)
+        // {
+        //     if (slot.item.id == item.id)
+        //     {
+        //         return slot;
+        //     }
+        // }
     }
 
     public InventorySlot GetEmptySlot()
     {
         return Slots.FirstOrDefault(slot => slot.item.id < 0);
+
+        // foreach (var slot in Slots)
+        // {
+        //     if (slot.item.id < 0)
+        //     {
+        //         return slot;
+        //     }
+        // }
     }
 
     public bool IsContainItem(ItemObject itemObject)
-    {
+    { 
         return Slots.FirstOrDefault(slot => slot.item.id == itemObject.data.id) != null;
     }
 
-    public void SwapItem(InventorySlot slot1, InventorySlot slot2)
+    public void SwapItems(InventorySlot slot1, InventorySlot slot2)
     {
         if (slot1 == slot2) 
             return;
@@ -106,5 +122,11 @@ public class InventoryObject : ScriptableObject
         slotToUse.AddItem(slotToUse.item, slotToUse.amount - 1);
 
         OnUseItem.Invoke(itemObject);
+    }
+
+    [ContextMenu("Clear")]
+    public void Clear()
+    {
+        container.Clear();
     }
 }
