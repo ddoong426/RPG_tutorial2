@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 525445827904804801}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_R1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41,7 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8169250086055066695}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger4_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -72,7 +72,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 579076455382251325}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n50
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,7 +104,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7664679074290361016}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Rb0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -135,7 +135,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5018095628168687545}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair44
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -166,7 +166,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3423799748381161259}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -198,7 +198,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5921143412015711720}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n51
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -230,7 +230,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6213858411161722391}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger3_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -245,8 +245,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 382811969143613779}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.019410554, y: -0.0033301397, z: 0.033712126, w: 0.99923754}
-  m_LocalPosition: {x: -0.0057136556, y: 6.938893e-17, z: 8.8817837e-17}
+  m_LocalRotation: {x: -0.018079525, y: 0.3158792, z: -0.07482014, w: -0.9456719}
+  m_LocalPosition: {x: -0.0057136808, y: 0.0000000015133863, z: -0.0000000025029057}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -262,7 +262,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4548196282118658584}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Root
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -301,7 +301,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5945603633852561585}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair42
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -333,7 +333,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 37365336535549604}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Elbow_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -348,8 +348,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 543312827182656329}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.00003305595, y: -0.0000012923695, z: -0.039066583, w: 0.99923664}
-  m_LocalPosition: {x: -0.123069994, y: -1.6653344e-16, z: 8.8817837e-17}
+  m_LocalRotation: {x: 0.08271584, y: -0.0006580948, z: -0.102601156, w: 0.9912773}
+  m_LocalPosition: {x: -0.123070136, y: 0.0000000018626333, z: 0.000000021420277}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -365,7 +365,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4609703245459892659}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger1_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -380,8 +380,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 611346634046347578}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0051267105, y: -0.124627255, z: 0.07341161, w: 0.98947084}
-  m_LocalPosition: {x: -0.045383014, y: -0.0065968083, z: -0.00008905519}
+  m_LocalRotation: {x: -0.021718206, y: 0.533257, z: -0.07769158, w: -0.84209824}
+  m_LocalPosition: {x: -0.0453831, y: -0.0065968186, z: -0.0000890746}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -397,7 +397,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 292760196916755280}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Head_parent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -428,7 +428,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2387368182023555870}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger4_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -459,7 +459,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2553216594681611502}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -491,7 +491,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5441827663611682002}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair25
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -522,7 +522,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1637773500223352268}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -554,7 +554,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1924919168190336429}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair20
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -585,7 +585,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2559416128693610733}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKScalerRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -616,7 +616,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7909503368450230952}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair40
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -648,7 +648,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4784468577089986303}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Mesh
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -685,7 +685,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9042181708466935214}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Head_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -700,8 +700,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 844036466254610389}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.15448363, w: 0.9879954}
-  m_LocalPosition: {x: -0.024099441, y: -4.4408918e-17, z: -6.599418e-17}
+  m_LocalRotation: {x: 0.14033458, y: 0.0584811, z: 0.18869112, w: 0.97019684}
+  m_LocalPosition: {x: -0.024099447, y: -0.0000000018626357, z: -0.0000000018626362}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -718,7 +718,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3644821165785617725}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger4_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -749,7 +749,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6234378155194521796}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n30
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -781,7 +781,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9210648743014800643}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Wrist_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -796,8 +796,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 981787746090584286}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0029312107, y: 0.042636994, z: -0.032997437, w: 0.9985413}
-  m_LocalPosition: {x: -0.14454664, y: -5.4400924e-16, z: 9.592326e-15}
+  m_LocalRotation: {x: 0.033096015, y: 0.26821727, z: -0.024814682, w: 0.96246994}
+  m_LocalPosition: {x: -0.14454685, y: -0.000000003725262, z: 0.0000000065192065}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -817,7 +817,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6668446088324510159}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKParentConstraintRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -849,7 +849,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5769550783852022558}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n27
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -880,7 +880,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7811976097591641409}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger3_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -895,8 +895,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1130559995937578679}
   serializedVersion: 2
-  m_LocalRotation: {x: 1.0298026e-15, y: 0.05559615, z: -0.023209857, w: 0.99818355}
-  m_LocalPosition: {x: 0.007434637, y: 9.992007e-17, z: -1.7763567e-16}
+  m_LocalRotation: {x: 0.006164936, y: -0.21412154, z: -0.009419005, w: 0.9767422}
+  m_LocalPosition: {x: 0.007434656, y: -8.148981e-10, z: -0.000000008440021}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -912,7 +912,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5472854972423032966}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger2_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -927,8 +927,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1139910118275989187}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.004842501, y: -0.029998839, z: 0.14901997, w: 0.9883672}
-  m_LocalPosition: {x: -0.014952942, y: 3.5527135e-16, z: 4.4408918e-17}
+  m_LocalRotation: {x: -0.0054834746, y: 0.32249916, z: -0.2731823, w: -0.90627575}
+  m_LocalPosition: {x: -0.014952955, y: 0.0000000013969714, z: -0.000000007450516}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -944,7 +944,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2522295147171155967}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -976,7 +976,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7076787410126141493}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger4_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1007,7 +1007,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1605132942275218052}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger1_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1022,8 +1022,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1352246103242875424}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.48970526, y: -0.18220784, z: -0.2617931, w: 0.81145144}
-  m_LocalPosition: {x: 0.021976423, y: -0.014259477, z: 0.015123329}
+  m_LocalRotation: {x: -0.47176328, y: -0.21606997, z: -0.23658219, w: 0.8214512}
+  m_LocalPosition: {x: 0.02197645, y: -0.014259475, z: 0.015123356}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1039,7 +1039,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 522416451675718415}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Wrist_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1054,8 +1054,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1357679693738666570}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0029312107, y: 0.042636994, z: -0.032997437, w: 0.9985413}
-  m_LocalPosition: {x: 0.14454664, y: -6.661338e-17, z: -3.3129054e-14}
+  m_LocalRotation: {x: -0.0018794122, y: 0.15565886, z: -0.033532437, w: 0.9872398}
+  m_LocalPosition: {x: 0.14454672, y: -0.0000000013969728, z: -0.0000000069848616}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1075,7 +1075,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6019524323852217387}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RootPart1_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1090,8 +1090,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1384052118933259385}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.07247371, y: -5.5511148e-18, z: -8.404159e-18}
+  m_LocalRotation: {x: -0.015498054, y: -0.0009431677, z: -0.026712868, w: 0.99952257}
+  m_LocalPosition: {x: -0.07247373, y: -0.000000007450572, z: -0.0000000027939626}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1107,7 +1107,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 69569579669892341}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_R0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1139,7 +1139,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4350851878759625567}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKOffsetSpine1_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1171,7 +1171,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3200008195971049765}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger3_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1186,8 +1186,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1465639340839996748}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.028839493, y: -0.042787477, z: 0.009279396, w: 0.99862474}
-  m_LocalPosition: {x: -0.008562762, y: -1.11022296e-17, z: 8.8817837e-16}
+  m_LocalRotation: {x: 0.029588364, y: 0.3516536, z: 0.016442386, w: -0.935518}
+  m_LocalPosition: {x: -0.008562764, y: 9.313143e-10, z: 0.0000000016297996}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1203,7 +1203,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7324755495654345310}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_L1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1235,7 +1235,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5013806090581662499}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKXRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1266,7 +1266,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3946949586849665084}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKOffsetSpine2_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1298,7 +1298,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8148305865226860155}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n53
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1330,7 +1330,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3387629411066600666}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair15
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1362,7 +1362,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6262200311809696936}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1394,7 +1394,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5527442024878134304}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_Root
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1445,7 +1445,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8387517004665551934}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Cup_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1460,8 +1460,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1954073778306065708}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00013582307, y: 0.006514535, z: 0.020844262, w: 0.9997615}
-  m_LocalPosition: {x: 0.007322934, y: 0.0046200687, z: 0.0007083429}
+  m_LocalRotation: {x: 0.00013590012, y: 0.006514563, z: 0.020844268, w: 0.9997616}
+  m_LocalPosition: {x: 0.007322932, y: 0.004620071, z: 0.0007083336}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1478,7 +1478,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6372369882939223735}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKSpRootFollowOffset_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1510,7 +1510,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7205128954260830330}
   - component: {fileID: 7275747416208569470}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Arm_m05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1657,7 +1657,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3731186817042977694}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_L0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1689,7 +1689,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7278971150079036732}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hip_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1704,8 +1704,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2132295657643503411}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.04155484, y: 0.9991117, z: 0.0015654227, w: -0.0068278806}
-  m_LocalPosition: {x: 0.024324033, y: -0.0027286867, z: -0.068496965}
+  m_LocalRotation: {x: 0.1647465, y: 0.9816081, z: 0.020587629, w: -0.09423548}
+  m_LocalPosition: {x: 0.024324037, y: -0.0027286808, z: -0.06849699}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1721,7 +1721,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1193098117167679162}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MotionSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1755,7 +1755,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1531206874864702540}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair39
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1787,7 +1787,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7894379847616312600}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1819,7 +1819,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2046352861584182618}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger3_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1834,8 +1834,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2170514808415673044}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00044293492, y: -0.01714451, z: -0.000007684955, w: 0.99985296}
-  m_LocalPosition: {x: -0.0068505118, y: -4.163336e-16, z: -2.3092638e-15}
+  m_LocalRotation: {x: -0.014186368, y: 0.3321622, z: -0.00015720724, w: -0.9431156}
+  m_LocalPosition: {x: -0.0068505127, y: -9.313143e-10, z: 0.000000004656568}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1851,7 +1851,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7995299192931894005}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKSpRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1893,7 +1893,7 @@ GameObject:
   - component: {fileID: 1141113194723168846}
   - component: {fileID: 8047753430812052677}
   - component: {fileID: 5730020015437149541}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1908,7 +1908,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2245159282808081096}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1917,6 +1917,7 @@ Transform:
   - {fileID: 6851667903657758580}
   - {fileID: 3181259533638186137}
   - {fileID: 5021297982472372025}
+  - {fileID: 8834342704555854174}
   m_Father: {fileID: 1433030285662542092}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &2457498640982696831
@@ -1943,10 +1944,10 @@ MonoBehaviour:
   MAXHP: 0
   MP: 0
   MAXMP: 0
-  AttackPower: 0
+  AttackPower: 1
   animator: {fileID: 0}
-  manualCollider: {fileID: 0}
-  playerData: {fileID: 0}
+  manualCollider: {fileID: 5288632238134128474}
+  playerData: {fileID: 11400000, guid: bad0aebd0e75e5c498536618c5515949, type: 2}
   characterController: {fileID: 0}
   isPerformingAction: 0
   applyRootMotion: 0
@@ -1957,7 +1958,7 @@ MonoBehaviour:
   playerAnimationManager: {fileID: 0}
   playerMovementManager: {fileID: 0}
   playerAudioManager: {fileID: 0}
-  playerInGameUI: {fileID: 0}
+  playerInGameUI: {fileID: 6584346791114161174}
 --- !u!114 &6427085469683401964
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2047,7 +2048,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -2189,7 +2190,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8428523318237056625}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair37
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2221,7 +2222,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6351673893031215251}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger3_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2236,8 +2237,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2473199478069506866}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0005577601, y: -0.0013007374, z: 0.09525359, w: 0.99545205}
-  m_LocalPosition: {x: 0.009753184, y: 1.5987211e-15, z: -7.549516e-16}
+  m_LocalRotation: {x: -0.0052813287, y: -0.13661796, z: 0.14089002, w: 0.98053944}
+  m_LocalPosition: {x: 0.009753202, y: 0.0000000011641423, z: -0.0000000018626224}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2253,7 +2254,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 178329384250462523}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n20
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2285,7 +2286,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 352097853967534672}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n52
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2316,7 +2317,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2282069082130237655}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n15
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2348,7 +2349,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3240108493165047776}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair24
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2380,7 +2381,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4087699339591831878}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n56
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2412,7 +2413,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2015354719922531039}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Knee_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2427,8 +2428,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2633015069452775828}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.18581939, w: 0.98258394}
-  m_LocalPosition: {x: -0.17401506, y: 1.6098233e-16, z: 7.7715604e-17}
+  m_LocalRotation: {x: -0.054680318, y: -0.0016514137, z: 0.09708342, w: 0.9937717}
+  m_LocalPosition: {x: -0.17401506, y: -0.000000014901132, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2444,7 +2445,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2019717880758068071}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n24
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2476,7 +2477,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2933858127956779675}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2508,7 +2509,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4733906258312565118}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2540,7 +2541,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1304171945894021763}
   - component: {fileID: 9010962151985346339}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2625,7 +2626,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3495208038426619935}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger2_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2640,8 +2641,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2697494223812056671}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.014565382, y: -0.05077313, z: 0.04056516, w: 0.9977797}
-  m_LocalPosition: {x: -0.014471028, y: 1.11022296e-17, z: 4.4408918e-16}
+  m_LocalRotation: {x: 0.003948853, y: 0.35331252, z: -0.012435121, w: -0.9354143}
+  m_LocalPosition: {x: -0.014471056, y: -9.3131486e-10, z: 0.0000000055878866}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2657,7 +2658,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2819980254571783772}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger1_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2672,8 +2673,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2715943256733004944}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0072666933, y: -0.14579453, z: 0.057440817, w: 0.9876192}
-  m_LocalPosition: {x: 0.054840233, y: -1.11022296e-17, z: -9.237055e-15}
+  m_LocalRotation: {x: -0.005234629, y: 0.47178826, z: -0.042099293, w: -0.8806907}
+  m_LocalPosition: {x: 0.05484029, y: 0.0000000027939429, z: 0.000000014901018}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2689,7 +2690,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4779022748499142296}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger1_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2704,8 +2705,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2747853947180843327}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.003200082, y: -0.11027048, z: 0.030697826, w: 0.99342227}
-  m_LocalPosition: {x: -0.049860157, y: 0.01193986, z: 0.00018067964}
+  m_LocalRotation: {x: 0.03544326, y: 0.5190329, z: -0.055034038, w: -0.8522441}
+  m_LocalPosition: {x: -0.04986019, y: 0.011939865, z: 0.00018069269}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2721,7 +2722,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6809322873950806245}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Chest_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2736,8 +2737,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2809228363172247519}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: -0.09874639, w: 0.99511266}
-  m_LocalPosition: {x: -0.06538501, y: -1.11022296e-16, z: -7.889868e-17}
+  m_LocalRotation: {x: -0.048091993, y: 0.019452572, z: -0.09861338, w: 0.99377275}
+  m_LocalPosition: {x: -0.06538503, y: -0.000000014901118, z: -0.0000000074505535}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2758,7 +2759,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4617263736917713067}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Group
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2790,7 +2791,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3074841337464987838}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Scapula_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2805,8 +2806,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2890816669801194236}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.03775862, y: -0.7061855, z: 0.020191444, w: 0.7067309}
-  m_LocalPosition: {x: -0.027907668, y: -0.016502788, z: -0.036708724}
+  m_LocalRotation: {x: 0.037758574, y: 0.70618564, z: -0.02019146, w: -0.70673084}
+  m_LocalPosition: {x: -0.027907683, y: -0.016502794, z: -0.036708746}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2822,7 +2823,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2420261531438967292}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2854,7 +2855,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 400844986141536248}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger2_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2869,8 +2870,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3045871956657903778}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.004842501, y: -0.029998839, z: 0.14901997, w: 0.9883672}
-  m_LocalPosition: {x: 0.014952942, y: 1.6875389e-15, z: -1.0214052e-15}
+  m_LocalRotation: {x: 0.0041421945, y: -0.28119072, z: 0.24234101, w: 0.9285394}
+  m_LocalPosition: {x: 0.014952964, y: 0.000000025611149, z: -0.0000000093131245}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2886,7 +2887,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7684920508340881365}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Lb0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2917,7 +2918,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6738823047445357885}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2949,7 +2950,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3822337772748192414}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger3_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2964,8 +2965,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3317772482183944014}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.019410554, y: -0.0033301397, z: 0.033712126, w: 0.99923754}
-  m_LocalPosition: {x: 0.0057136556, y: -5.273559e-17, z: -5.32907e-16}
+  m_LocalRotation: {x: 0.020683674, y: -0.24895969, z: 0.06701014, w: 0.96597147}
+  m_LocalPosition: {x: 0.0057136524, y: 5.238635e-10, z: 0.000000011641408}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2981,7 +2982,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3102584701895863035}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3004,6 +3005,54 @@ Transform:
   - {fileID: 1637773500223352268}
   m_Father: {fileID: 3259456641255798819}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3353442394611556582
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8834342704555854174}
+  - component: {fileID: 5288632238134128474}
+  m_Layer: 8
+  m_Name: DamageCollider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8834342704555854174
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3353442394611556582}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.13, z: 0.742}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7003135321469421035}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5288632238134128474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3353442394611556582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5288debafb056104a8ef237c121a025a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  boxSize: {x: 2, y: 2, z: 2}
+  layermask:
+    serializedVersion: 2
+    m_Bits: 1024
 --- !u!1 &3354956544389122107
 GameObject:
   m_ObjectHideFlags: 0
@@ -3013,7 +3062,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4732921726985424052}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair28
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3045,7 +3094,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4054643248847143858}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair38
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3076,7 +3125,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 174642099394113276}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair33
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3108,7 +3157,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3036855525324373666}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Knee_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3123,8 +3172,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3416373680781526086}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.18581939, w: 0.98258394}
-  m_LocalPosition: {x: 0.17401506, y: -1.0547118e-16, z: -6.661338e-17}
+  m_LocalRotation: {x: 0.048763167, y: 0.01000737, z: -0.045489177, w: -0.9977238}
+  m_LocalPosition: {x: 0.17401512, y: 0.0000000149011194, z: -0.000000031664875}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3140,7 +3189,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5021297982472372025}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: M05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3174,7 +3223,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5385481250453305402}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKXRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3205,7 +3254,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7458020480323347345}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Scapula_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3220,8 +3269,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3483168960317798537}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.7061855, y: -0.03775862, z: 0.7067309, w: -0.020191444}
-  m_LocalPosition: {x: -0.027907668, y: -0.016502788, z: 0.036708724}
+  m_LocalRotation: {x: 0.7061856, y: -0.03775856, z: 0.7067309, w: -0.020191487}
+  m_LocalPosition: {x: -0.027907668, y: -0.016502805, z: 0.03670874}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3237,7 +3286,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4634215036522567839}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair23
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3269,7 +3318,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7274429660814636111}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger2_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3284,8 +3333,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3531220116715480959}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0003234899, y: -0.04655385, z: -0.00004497729, w: 0.99891573}
-  m_LocalPosition: {x: -0.01209523, y: -4.4408918e-17, z: -3.5527135e-16}
+  m_LocalRotation: {x: -0.014034531, y: 0.35839897, z: -0.0006388574, w: -0.9334628}
+  m_LocalPosition: {x: -0.012095232, y: 0, z: 0.000000024097751}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3301,7 +3350,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3980045232555617122}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair21
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3333,7 +3382,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4516429869192048023}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n26
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3365,7 +3414,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 229454312318949075}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger2_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3380,8 +3429,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3603394082230312907}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.058899067, y: -0.1644711, z: -0.009497299, w: 0.98457605}
-  m_LocalPosition: {x: -0.008349125, y: 1.2212452e-16, z: -1.0756106e-11}
+  m_LocalRotation: {x: -0.063886814, y: 0.38076955, z: -0.018008512, w: -0.92228454}
+  m_LocalPosition: {x: -0.00834914, y: 2.328286e-10, z: 0.0000000125727375}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3397,7 +3446,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5601445198883161022}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger1_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3412,8 +3461,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3695730632950801390}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.001032139, y: -0.12851855, z: 0.046518184, w: 0.99061495}
-  m_LocalPosition: {x: 0.04228346, y: 0.019058758, z: -0.00009612711}
+  m_LocalRotation: {x: -0.033462077, y: -0.4392319, z: 0.23114778, w: 0.8674828}
+  m_LocalPosition: {x: 0.042283505, y: 0.019058768, z: -0.00009611063}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3429,7 +3478,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2204370948973831664}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n19
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3460,7 +3509,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1556453016899808290}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKExtraSpine1_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3492,7 +3541,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7526855911471724175}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Main
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3527,7 +3576,7 @@ GameObject:
   - component: {fileID: 4966362312761477218}
   - component: {fileID: 715329383069892334}
   - component: {fileID: 832742119350873472}
-  m_Layer: 6
+  m_Layer: 8
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3629,7 +3678,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5026960885035372282}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3662,7 +3711,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7546405115368486413}
   - component: {fileID: 6843181526463541311}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Leg_M05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3775,7 +3824,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5418077342023358378}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger1_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3790,8 +3839,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3949091813172024057}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0072666933, y: -0.14579453, z: 0.057440817, w: 0.9876192}
-  m_LocalPosition: {x: -0.054840233, y: -1.11022296e-17, z: 7.105427e-16}
+  m_LocalRotation: {x: -0.005961917, y: 0.53280926, z: -0.03560728, w: -0.84546494}
+  m_LocalPosition: {x: -0.054840285, y: -4.6565754e-10, z: -0.000000010244459}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3807,7 +3856,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1223538448966453534}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Toes_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3822,8 +3871,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3961173546354336314}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0047717397, y: 0.0037251196, z: -0.6153453, w: 0.7882344}
-  m_LocalPosition: {x: -0.025468253, y: 0.051325854, z: -1.4432899e-16}
+  m_LocalRotation: {x: 0.0047717653, y: 0.0037251052, z: -0.6153454, w: 0.7882344}
+  m_LocalPosition: {x: -0.02546827, y: 0.05132588, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3840,7 +3889,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1659981565947573862}
   - component: {fileID: 5080283245419843809}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Face
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3925,7 +3974,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4196374739362835952}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ChestA_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3957,7 +4006,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6377432076285899387}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n23
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3988,7 +4037,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6164293014956515255}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger4_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4019,7 +4068,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9035924037614426547}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n29
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4188,7 +4237,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1922532734658026651}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKIKParentConstraintSpine_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4220,7 +4269,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1460534753749898614}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4252,7 +4301,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8472633447385735032}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4284,7 +4333,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 116699345250827142}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4316,7 +4365,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2489522304602007899}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKSpSpineOffset_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4348,7 +4397,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 312059907279569118}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair43
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4380,7 +4429,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 235516690276285189}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sword_parentR
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4412,7 +4461,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1847473789975095419}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n32
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4443,7 +4492,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3565155074074794507}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_C0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4475,7 +4524,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2003616448044481441}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Chest_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4506,7 +4555,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 890133167767896763}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair16
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4538,7 +4587,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2091471279110720032}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ankle_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4553,8 +4602,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4685732320282535146}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0058305888, y: -0.00620997, z: -0.13099575, w: 0.99134636}
-  m_LocalPosition: {x: 0.15214053, y: -1.2212452e-15, z: 2.1094236e-16}
+  m_LocalRotation: {x: 0.078493044, y: 0.2041521, z: -0.16894367, w: -0.9610509}
+  m_LocalPosition: {x: 0.15214065, y: 0.00000004470336, z: -0.000000014901114}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4570,7 +4619,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2188945659298463040}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n58
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4601,7 +4650,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6824866454866281230}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair27
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4633,7 +4682,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6763303814372695381}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4664,7 +4713,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 920179409190913362}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Cup_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4679,8 +4728,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4859419218361158080}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00013582307, y: 0.006514535, z: 0.020844262, w: 0.9997615}
-  m_LocalPosition: {x: -0.007322934, y: -0.0046200687, z: -0.0007083429}
+  m_LocalRotation: {x: 0.00013589443, y: 0.0065146023, z: 0.02084432, w: 0.9997616}
+  m_LocalPosition: {x: -0.0073229517, y: -0.004620071, z: -0.00070833444}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4697,7 +4746,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2111597155694597457}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger4_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4728,7 +4777,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9214363514863926619}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: viewPort
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4759,7 +4808,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7995454575626026142}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4791,7 +4840,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3219982427426443814}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKXOffsetRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4823,7 +4872,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3181259533638186137}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: GroundCheckPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4854,7 +4903,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5093377877957517504}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4886,7 +4935,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5564670022884236065}
   - component: {fileID: 1917353256032586846}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4971,7 +5020,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4858507622938089941}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hip_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4986,8 +5035,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5227975609195898558}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.9991117, y: 0.04155484, z: 0.0068278806, w: 0.0015654227}
-  m_LocalPosition: {x: 0.024324033, y: -0.0027286867, z: 0.068496965}
+  m_LocalRotation: {x: 0.9510407, y: 0.24331616, z: 0.18191318, w: -0.056802545}
+  m_LocalPosition: {x: 0.024324052, y: -0.0027286883, z: 0.06849699}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5003,7 +5052,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3125035075932656749}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Rb1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5034,7 +5083,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2777451980231854609}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ChestA_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5066,7 +5115,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6663679174003452401}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair22
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5098,7 +5147,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2105286636894403797}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Lb2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5129,7 +5178,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3930999982951135054}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Root_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5144,8 +5193,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5433321353181713732}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.4929504, y: -0.50695163, z: -0.4929504, w: 0.50695163}
-  m_LocalPosition: {x: 9.272615e-18, y: 0.37578225, z: -0.006773979}
+  m_LocalRotation: {x: 0.50143963, y: -0.48268312, z: -0.51230603, w: 0.5031081}
+  m_LocalPosition: {x: 0.0011727368, y: 0.3410133, z: -0.04410448}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5164,7 +5213,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6737058752130760063}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5372,7 +5421,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1702474627152175986}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair17
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5404,7 +5453,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 481305956832626011}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger3_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5419,8 +5468,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5895754490205882321}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.028839493, y: -0.042787477, z: 0.009279396, w: 0.99862474}
-  m_LocalPosition: {x: 0.008562762, y: 0, z: -1.1546319e-15}
+  m_LocalRotation: {x: -0.029428568, y: -0.28530422, z: -0.010882658, w: 0.9579233}
+  m_LocalPosition: {x: 0.00856278, y: -9.3131386e-10, z: 0.000000016763643}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5436,7 +5485,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3640291468154315267}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair26
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5468,7 +5517,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8255283384126287132}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKOffsetRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5500,7 +5549,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3251112562530781288}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Accessories_parentA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5531,7 +5580,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 851071056165185566}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Shoulder_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5546,8 +5595,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6056269530493708276}
   serializedVersion: 2
-  m_LocalRotation: {x: 1.8577065e-15, y: 0.0001253739, z: -0.019715404, w: 0.9998056}
-  m_LocalPosition: {x: 0.032427937, y: -9.952039e-14, z: 4.4408918e-16}
+  m_LocalRotation: {x: 0.07040244, y: -0.37812212, z: -0.126497, w: 0.9143663}
+  m_LocalPosition: {x: 0.03242795, y: -2.3282941e-10, z: 0.000000006752048}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5563,7 +5612,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6132240963975272216}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirtR2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5595,7 +5644,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8264544315816388726}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger4_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5626,7 +5675,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6969111021216048254}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Lb1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5657,7 +5706,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2992988236769043711}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair36
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5689,7 +5738,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4813241828587722271}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5721,7 +5770,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 964009308170278852}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair19
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5753,7 +5802,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8079887719144685211}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ankle_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5768,8 +5817,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6329158244390519708}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0058305888, y: -0.00620997, z: -0.13099575, w: 0.99134636}
-  m_LocalPosition: {x: -0.15214053, y: 1.6153744e-15, z: 1.7763567e-16}
+  m_LocalRotation: {x: -0.008770326, y: -0.07465905, z: -0.28060538, w: 0.956875}
+  m_LocalPosition: {x: -0.15214053, y: 0.000000014901137, z: 0.000000011175853}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5785,7 +5834,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2049166917080908658}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5817,7 +5866,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7072165014202761290}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Neck_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5832,8 +5881,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6387066110406464895}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: -0.16679001, w: 0.98599243}
-  m_LocalPosition: {x: -0.07160013, y: -3.330669e-17, z: 1.2725978e-16}
+  m_LocalRotation: {x: 0.00000003477301, y: -4.1746845e-10, z: -0.1667894, w: 0.98599255}
+  m_LocalPosition: {x: -0.071600154, y: -0.000000014901098, z: -0.000000012572797}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5849,7 +5898,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5437431638041019201}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: HeadEnd_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5881,7 +5930,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4064520985590414232}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair29
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5912,7 +5961,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6465735327539650033}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sword_parentL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5943,7 +5992,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3880307453162486860}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger3_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5958,8 +6007,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6584506295374454943}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0005577601, y: -0.0013007374, z: 0.09525359, w: 0.99545205}
-  m_LocalPosition: {x: -0.009753184, y: -1.1546319e-15, z: -8.8817837e-17}
+  m_LocalRotation: {x: 0.006697545, y: 0.17360385, z: -0.16839519, w: -0.9702886}
+  m_LocalPosition: {x: -0.009753198, y: 0, z: -0.000000007450518}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5975,7 +6024,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8410057213344153255}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger1_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5990,8 +6039,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6610820266009502213}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.48970526, y: -0.18220784, z: -0.2617931, w: 0.81145144}
-  m_LocalPosition: {x: -0.021976423, y: 0.014259477, z: -0.015123329}
+  m_LocalRotation: {x: 0.471761, y: 0.21606377, z: 0.23659739, w: -0.8214498}
+  m_LocalPosition: {x: -0.021976445, y: 0.014259486, z: -0.01512337}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6007,7 +6056,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6952511683883212610}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger1_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6022,8 +6071,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6649027140401415477}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.001032139, y: -0.12851855, z: 0.046518184, w: 0.99061495}
-  m_LocalPosition: {x: -0.04228346, y: -0.019058758, z: 0.00009612711}
+  m_LocalRotation: {x: -0.032649066, y: 0.5091308, z: -0.07782199, w: -0.8565417}
+  m_LocalPosition: {x: -0.04228355, y: -0.019058779, z: 0.000096117205}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6039,7 +6088,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3624951708033619213}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n17
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6071,7 +6120,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7448214927320369654}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6103,7 +6152,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1481205698394279605}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6134,7 +6183,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8345387589317938638}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_C1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6166,7 +6215,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1821076931449832413}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n57
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6198,7 +6247,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4624236440779474105}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n55
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6229,7 +6278,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6811266936207439946}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Toes_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6244,8 +6293,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6929029244691305785}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0047727674, y: 0.0037259222, z: -0.6153453, w: 0.7882344}
-  m_LocalPosition: {x: 0.025468253, y: -0.051325854, z: 2.2204459e-17}
+  m_LocalRotation: {x: 0.0047728624, y: 0.0037259294, z: -0.6153455, w: 0.78823435}
+  m_LocalPosition: {x: 0.025468253, y: -0.051325873, z: -0.000000026076934}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6261,7 +6310,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1891169472336174438}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n25
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6293,7 +6342,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4914556870396961459}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger2_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6308,8 +6357,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7029968176784726746}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0003234899, y: -0.04655385, z: -0.00004497729, w: 0.99891573}
-  m_LocalPosition: {x: 0.01209523, y: 1.0547118e-16, z: -2.8421708e-15}
+  m_LocalRotation: {x: 0.013978805, y: -0.29160795, z: 0.0015650126, w: 0.95643455}
+  m_LocalPosition: {x: 0.012095247, y: 0.0000000014551779, z: -0.000000025029054}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6325,7 +6374,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5517925630008499793}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair30
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6357,7 +6406,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4690240168785375739}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKExtraSpine2_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6389,7 +6438,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8046273287543951636}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKHandle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6422,7 +6471,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3594515443587356521}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n54
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6454,7 +6503,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3578911950043506980}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger1_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6469,8 +6518,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7209547256208489574}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.003200082, y: -0.11027048, z: 0.030697826, w: 0.99342227}
-  m_LocalPosition: {x: 0.049860157, y: -0.01193986, z: -0.00018067964}
+  m_LocalRotation: {x: 0.0076535325, y: -0.45439088, z: -0.04411654, w: 0.8896764}
+  m_LocalPosition: {x: 0.04986021, y: -0.011939865, z: -0.00018068975}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6486,7 +6535,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2843054831886836833}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6523,7 +6572,7 @@ GameObject:
   - component: {fileID: 5987795580235895377}
   m_Layer: 0
   m_Name: ThirdCam
-  m_TagString: Untagged
+  m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6665,7 +6714,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8470608874088774406}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6698,7 +6747,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7957661194660663449}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger1_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6713,8 +6762,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7344284937324063404}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0051267105, y: -0.124627255, z: 0.07341161, w: 0.98947084}
-  m_LocalPosition: {x: 0.045383014, y: 0.0065968083, z: 0.00008905519}
+  m_LocalRotation: {x: 0.012902467, y: 0.47320712, z: -0.15902734, w: -0.86638266}
+  m_LocalPosition: {x: 0.04538308, y: 0.006596811, z: 0.00008907548}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6730,7 +6779,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8982368324593310492}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Shoulder_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6745,8 +6794,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7349290683389076081}
   serializedVersion: 2
-  m_LocalRotation: {x: 4.532395e-16, y: 0.0001253739, z: -0.019715404, w: 0.9998056}
-  m_LocalPosition: {x: -0.032427937, y: 5.7442935e-14, z: -1.7763567e-16}
+  m_LocalRotation: {x: -0.111386344, y: -0.35163504, z: 0.077693395, w: 0.9262341}
+  m_LocalPosition: {x: -0.032427978, y: 0.0000000013969771, z: -0.000000012572784}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6784,6 +6833,7 @@ Transform:
   m_Children:
   - {fileID: 7003135321469421035}
   - {fileID: 121216822191749704}
+  - {fileID: 6133161295404635156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7361631533477975474
@@ -6795,7 +6845,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4453989577724941350}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Cb1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6826,7 +6876,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7372577980237206100}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger2_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6841,8 +6891,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7399977990785170019}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0058947434, y: -0.15789393, z: -0.008420819, w: 0.9874026}
-  m_LocalPosition: {x: -0.011138139, y: 1.304512e-16, z: -4.4408918e-16}
+  m_LocalRotation: {x: -0.007265511, y: 0.35165152, z: -0.0033254914, w: -0.9360969}
+  m_LocalPosition: {x: -0.011138152, y: -9.604181e-10, z: -0.000000014406265}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6858,7 +6908,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6858386220556846157}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger4_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6889,7 +6939,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 807733684042695810}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n28
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6921,7 +6971,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 741247800807120854}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IndexFinger2_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6936,8 +6986,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7463841235221837142}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.014565382, y: -0.05077313, z: 0.04056516, w: 0.9977797}
-  m_LocalPosition: {x: 0.014471028, y: -1.11022296e-16, z: -3.9968025e-15}
+  m_LocalRotation: {x: -0.006050556, y: -0.28675076, z: 0.015406316, w: 0.95786226}
+  m_LocalPosition: {x: 0.014471059, y: 0.0000000018626286, z: -0.000000007974374}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6953,7 +7003,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 131656644901984096}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKIKSpine_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6984,7 +7034,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3595887153594658270}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n21
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7016,7 +7066,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2323897166263503876}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKRootConstraint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7049,7 +7099,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1569465532606204610}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKIKSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7081,7 +7131,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7028150136437461217}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Spine1_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7096,8 +7146,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7649170004204968358}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.0972205, w: 0.9952629}
-  m_LocalPosition: {x: -0.07247371, y: -2.6367795e-17, z: -5.703931e-17}
+  m_LocalRotation: {x: -0.14073509, y: -0.0044882293, z: 0.084069654, w: 0.9864613}
+  m_LocalPosition: {x: -0.07247372, y: -0.000000007450567, z: -0.00000000279396}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7113,7 +7163,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4887689120556561312}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger2_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7128,8 +7178,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7665633154358214103}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0058947434, y: -0.15789393, z: -0.008420819, w: 0.9874026}
-  m_LocalPosition: {x: 0.011138139, y: -2.7755573e-16, z: -3.28626e-15}
+  m_LocalRotation: {x: 0.007555036, y: -0.28475222, z: 0.0023866738, w: 0.9585684}
+  m_LocalPosition: {x: 0.01113815, y: -0.0000000013096595, z: 0.0000000127473525}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7145,7 +7195,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3147958412802712707}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Cb0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7176,7 +7226,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4493416834519353697}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ToesEnd_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7207,7 +7257,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7717493919779628816}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7238,7 +7288,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3259456641255798819}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7270,7 +7320,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7277971060378154771}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKJoints
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7303,7 +7353,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5154949529039317608}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FKExtraRoot_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7336,7 +7386,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3110031837543394202}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair32
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7368,7 +7418,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 187194763865641732}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair34
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7399,7 +7449,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1785402667348036366}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKSpine2_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7430,7 +7480,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7487047017002677267}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair35
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7462,7 +7512,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2756722051473267703}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: RingFinger3_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7477,8 +7527,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8116971411546213483}
   serializedVersion: 2
-  m_LocalRotation: {x: -4.762878e-16, y: 0.05559615, z: -0.023209857, w: 0.99818355}
-  m_LocalPosition: {x: -0.007434637, y: -1.11022296e-17, z: 1.7763567e-16}
+  m_LocalRotation: {x: -0.007180238, y: 0.28252423, z: 0.0077989115, w: -0.9592016}
+  m_LocalPosition: {x: -0.007434644, y: 3.492427e-10, z: 9.313134e-10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7494,7 +7544,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6161073736978462085}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: IKSpine1_M
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7525,7 +7575,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3108335928216736679}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger2_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7540,8 +7590,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8210238008265642683}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.058899067, y: -0.1644711, z: -0.009497299, w: 0.98457605}
-  m_LocalPosition: {x: 0.008349125, y: -1.2212452e-16, z: 1.0753886e-11}
+  m_LocalRotation: {x: -0.06560154, y: 0.3147383, z: -0.014845088, w: -0.9467924}
+  m_LocalPosition: {x: 0.00834914, y: 0.0000000020663515, z: 0.000000003201388}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7557,7 +7607,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1143173854540912418}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MiddleFinger3_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7572,8 +7622,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8238306909763274726}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00044293492, y: -0.01714451, z: -0.000007684955, w: 0.99985296}
-  m_LocalPosition: {x: 0.0068505118, y: 2.8865798e-16, z: 1.5099032e-15}
+  m_LocalRotation: {x: 0.0141791655, y: -0.26479188, z: 0.0010336634, w: 0.9642008}
+  m_LocalPosition: {x: 0.0068505337, y: 0.0000000013969704, z: -0.000000010069822}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7589,7 +7639,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6702880156975763420}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair18
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7621,7 +7671,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1261708151585245811}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair41
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7652,7 +7702,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8876904450994642503}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PinkyFinger4_R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7683,7 +7733,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1996660008381957250}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7716,7 +7766,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1771941083513754734}
   - component: {fileID: 3746934367815902873}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Body_m05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7840,7 +7890,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7902653234423678409}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n22
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7872,7 +7922,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3006960840136819842}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Elbow_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7887,8 +7937,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8711761484824615622}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.00003305595, y: -0.0000012923695, z: -0.039066583, w: 0.99923664}
-  m_LocalPosition: {x: 0.123069994, y: -2.8310687e-16, z: -7.105427e-16}
+  m_LocalRotation: {x: -0.14219074, y: -0.027811674, z: 0.20282139, w: -0.96843785}
+  m_LocalPosition: {x: 0.12307013, y: 0, z: -0.000000014435396}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7904,7 +7954,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2937236078707329585}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_Rb2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7935,7 +7985,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7807029379867816861}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7966,7 +8016,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6039707733467596085}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: HipSwingerStabilizer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7998,7 +8048,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1239985924331713185}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n16
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8030,7 +8080,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2233219025677738096}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n18
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8062,7 +8112,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6746458548969618024}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8094,7 +8144,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3201947747838440178}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n31
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8126,7 +8176,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1249248485399322637}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair31
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8158,7 +8208,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1356522173455678466}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ToesEnd_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8189,7 +8239,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5237989009350539741}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: ThumbFinger4_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8220,7 +8270,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4673129197577856184}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Chest_L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8251,7 +8301,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6651495684537351083}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Hair_n11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8283,7 +8333,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1428614211631175518}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: skirt_L2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8317,6 +8367,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: db4594b430fbffc4784480d4a40e5f1b, type: 3}
       propertyPath: m_Name
       value: Sword_M05
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: db4594b430fbffc4784480d4a40e5f1b, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: db4594b430fbffc4784480d4a40e5f1b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8377,3 +8431,144 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 3225761852444942314}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7680488568340487348
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1433030285662542092}
+    m_Modifications:
+    - target: {fileID: 2334324404718567335, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_Name
+      value: PlayerInGameUI
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600310339099795618, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4288739237702988123}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 49994bfaca48d104a8920261ef3a6fca, type: 3}
+--- !u!224 &6133161295404635156 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 4578980070028642464, guid: 49994bfaca48d104a8920261ef3a6fca,
+    type: 3}
+  m_PrefabInstance: {fileID: 7680488568340487348}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6584346791114161174 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3600310339099795618, guid: 49994bfaca48d104a8920261ef3a6fca,
+    type: 3}
+  m_PrefabInstance: {fileID: 7680488568340487348}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f81c1aab5b566674b8a0410a055f3c27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

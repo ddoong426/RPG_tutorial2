@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using static UnityEditor.Progress;
 
-public class PlayerActionManager : MonoBehaviour
+public class PlayerActionManager : MonoBehaviour, ISaveManager
 {
     PlayerManager player;
 
@@ -103,5 +103,15 @@ public class PlayerActionManager : MonoBehaviour
             Gizmos.color = Color.green;
             Gizmos.DrawRay(camera.transform.position, camera.transform.forward * maxDistance);
         }
+    }
+
+    public void SaveData(ref GameData gameData)
+    {
+        gameData.inventory = inventory.container;
+    }
+
+    public void LoadData(GameData gameData)
+    {
+        // inventory.container = gameData.inventory;
     }
 }

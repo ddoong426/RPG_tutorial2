@@ -19,6 +19,26 @@ MonoBehaviour:
     - allowItems: 
       slotUI: {fileID: 0}
       item:
+        id: 4
+        name: Potion
+        buffs:
+        - type: 0
+          value: 10
+      amount: 5
+    - allowItems: 
+      slotUI: {fileID: 0}
+      item:
+        id: 0
+        name: Helmet
+        buffs:
+        - type: 0
+          value: 10
+        - type: 3
+          value: 10
+      amount: 1
+    - allowItems: 
+      slotUI: {fileID: 0}
+      item:
         id: 1
         name: Sword
         buffs:
@@ -31,22 +51,24 @@ MonoBehaviour:
       slotUI: {fileID: 0}
       item:
         id: 3
-        name: Potion
-        buffs:
-        - type: 0
-          value: 10
-      amount: 0
-    - allowItems: 
-      slotUI: {fileID: 0}
-      item:
-        id: 0
-        name: Helmet
+        name: Shield
         buffs:
         - type: 0
           value: 10
         - type: 3
           value: 10
-      amount: 0
+      amount: 1
+    - allowItems: 
+      slotUI: {fileID: 0}
+      item:
+        id: 2
+        name: Boots
+        buffs:
+        - type: 0
+          value: 10
+        - type: 3
+          value: 10
+      amount: 1
     - allowItems: 
       slotUI: {fileID: 0}
       item:
@@ -124,17 +146,4 @@ MonoBehaviour:
         name: 
         buffs: []
       amount: 0
-    - allowItems: 
-      slotUI: {fileID: 0}
-      item:
-        id: -1
-        name: 
-        buffs: []
-      amount: 0
-    - allowItems: 
-      slotUI: {fileID: 0}
-      item:
-        id: -1
-        name: 
-        buffs: []
-      amount: 0
+  savePath: inventory
